@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Ollama logs + pid (kept local)
+ollama/logs/
+ollama/*.pid
+
+# common
+*.log
