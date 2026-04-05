@@ -7,3 +7,26 @@ ollama/*.pid
 
 # common
 *.log
+
+# Node
+node_modules/
+dist/
+.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Memory / session data (generated at runtime)
+memory/
+sessions/
